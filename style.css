@@ -1,0 +1,85 @@
+
+body {
+    background-color: #f2f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #20282d;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-brand img {
+    border-radius: 50%;
+    background-color: white;
+    padding: 3px;
+}
+
+.nav-link {
+    margin-left: 10px;
+}
+
+.header {
+    background-color: #dceefa;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.header img {
+    width: 100px;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    color: #104f85;
+}
+
+.header p {
+    color: #376b8f;
+}
+
+h1, h2 {
+    color: #104f85;
+}
+
+h2 {
+    border-bottom: 3px solid #18a477;
+    padding-bottom: 8px;
+    margin-top: 25px;
+}
+
+.form-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+    border-radius: 6px;
+}
+
+.btn-primary {
+    background-color: #104f85;
+    border-color: #104f85;
+}
+
+.btn-primary:hover {
+    background-color: #18a477;
+    border-color: #18a477;
+}
+
+.table thead {
+    background-color: #cfe2f8;
+}
+
+footer {
+    background-color: #20282d;
+    color: white;
+}
